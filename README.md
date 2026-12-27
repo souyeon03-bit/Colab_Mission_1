@@ -8,7 +8,7 @@
 ## 1. 협업 도구 (Notion) 결과 페이지 및 접근 권한
 
 - **Notion 결과 페이지 (보기 권한 공개 링크):**  
-  https://app.notion.com/p/42c166ba33f980329810fa1951ed606a?source=copy_link
+  https://neon-sky-ee9.notion.site/42c166ba33f980329810fa1951ed606a?source=copy_link
 - **주제 입력 Google Forms 링크:**  
   https://forms.gle/DArt3RPYLFwxmq4B8
 
